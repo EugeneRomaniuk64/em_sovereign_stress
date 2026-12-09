@@ -2,6 +2,7 @@
 
 ### File Structure
 
+```
 em_sovereign_stress/
 ├── data/
 │   ├── raw/
@@ -10,6 +11,7 @@ em_sovereign_stress/
 │   └── eda.ipynb
 ├── .gitignore
 ├── README.md
+```
 
 ### Data
 
